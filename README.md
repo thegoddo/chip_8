@@ -1,5 +1,7 @@
 # C++ Chip-8 Emulator
 
+![demo](/output.gif)
+
 A feature-complete Chip-8 interpreter written in C++11, using SDL2 for rendering and input handling. This emulator runs standard Chip-8 ROMs (games/programs).
 
 ## Features
